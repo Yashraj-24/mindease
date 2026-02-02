@@ -49,7 +49,7 @@ MindEase is a modern mental wellness platform that combines AI-powered tools wit
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/sarthakvitmal/mindease.git
+   git clone https://github.com/yashrajchoudhary/mindease.git
    cd mindease
 
 2. Install the nodemodules:
